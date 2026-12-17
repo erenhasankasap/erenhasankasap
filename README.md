@@ -14,6 +14,8 @@ At ESTIEM, I work on architectural integration for a local language model that u
 
 | Project | What I worked on |
 | --- | --- |
+| [Fuzzy Logic for RAG](https://github.com/erenhasankasap/fuzzy-logic-rag-retrieval) | Scored retrieved documents with a 27-rule Mamdani model. Includes five MATLAB scenarios. |
+| [Credit Card Default Prediction](https://github.com/erenhasankasap/credit-card-default-prediction) | Compared baseline and tuned decision trees. Recall rose from 35.42% to 56.22% on the test split. |
 | [AI Search Algorithms](https://github.com/erenhasankasap/Introduction-to-Artificial-Intelligence-Course-Project) | Compared eight search strategies for maze navigation in C as part of a course team. |
 | [Market ETL Pipeline](https://github.com/erenhasankasap/market-etl-pipeline) | Collected daily market data with Python and loaded it into PostgreSQL using Docker Compose. |
 | [PromptStudio AI](https://github.com/erenhasankasap/prompt-studio-ai) | Built a React app that turns placeholders in prompt templates into form fields. [Live demo](https://prompt-aistudio.netlify.app/) |

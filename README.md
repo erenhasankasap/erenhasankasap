@@ -1,6 +1,6 @@
 # Eren Hasan Kasap
 
-I study Mathematical Engineering at Yıldız Technical University in Istanbul. My work focuses on machine learning, information retrieval, and data engineering.
+I study Mathematical Engineering at Yıldız Technical University. My work focuses on machine learning, information retrieval, and data engineering.
 
 At ESTIEM, I work on architectural integration for a local language model that uses retrieval-augmented generation (RAG) to answer questions about organizational documents.
 
